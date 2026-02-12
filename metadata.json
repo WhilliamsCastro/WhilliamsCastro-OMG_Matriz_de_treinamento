@@ -1,0 +1,5 @@
+{
+  "name": "OMGTrainer - Ranking de Treinamentos",
+  "description": "Uma plataforma analítica para gerenciar e ranquear o desempenho de treinamentos dos colaboradores, com suporte a análise por IA, gráficos dinâmicos e exportação de relatórios.",
+  "requestFramePermissions": []
+}
